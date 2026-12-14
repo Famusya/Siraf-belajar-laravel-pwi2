@@ -14,5 +14,5 @@ class Product extends Model
         'price_product',
         'desc_product',
         'id_category',
-];
+    ];
 }
