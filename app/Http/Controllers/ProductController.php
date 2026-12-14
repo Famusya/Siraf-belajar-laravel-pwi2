@@ -10,9 +10,9 @@ class ProductController extends Controller
     public function index()
     {
         $data_toko = [
-            'nama_toko' => 'Faaris Muhammad Syafiiq',
-            'alamat_toko' => 'Jln. Nya Mana Yah?',
-            'status_toko' => 'Masih Bingung'
+            'nama_toko' => 'Toko Terapan',
+            'alamat_toko' => 'Jln. Telekomunikasi No. 1, Fakultas Ilmu Terapan',
+            'status_toko' => 'Buka'
         ];
 
         // query data produk, 10 data per halaman, data terbaru di atas
